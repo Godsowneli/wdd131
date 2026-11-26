@@ -1,0 +1,197 @@
+
+/* GENERAL PAGE STYLING */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Open Sans", sans-serif;
+    background-color: #F8F9FA;
+    color: #222222;
+    line-height: 1.6;
+}
+
+/* HEADER */
+header {
+    background-color: #14213D;
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+    border-bottom: 6px solid #FCA311;
+}
+
+header h1 {
+    font-family: "Poppins", sans-serif;
+    font-size: 2.2rem;
+    margin-top: 15px;
+}
+
+header p {
+    color: #FCA311;
+    font-size: 1.1rem;
+}
+
+/* LOGO */
+.logo {
+    display: inline-block;
+    margin-bottom: 10px;
+}
+
+.logo span {
+    font-family: "Poppins", sans-serif;
+    font-size: 3rem;
+    font-weight: 700;
+    color: #FCA311;
+    border: 3px solid #FCA311;
+    padding: 5px 18px;
+    border-radius: 12px;
+}
+
+.logo p {
+    font-size: 0.85rem;
+    margin-top: 12px;
+    letter-spacing: 2px;
+}
+
+/* MAIN CONTENT */
+main {
+    max-width: 1000px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+section {
+    background-color: white;
+    margin-bottom: 25px;
+    padding: 25px;
+    border-radius: 10px;
+    border-left: 6px solid #FCA311;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+}
+
+/* HEADINGS */
+h2 {
+    font-family: "Poppins", sans-serif;
+    color: #14213D;
+    border-bottom: 2px solid #FCA311;
+    padding-bottom: 10px;
+    margin-bottom: 18px;
+}
+
+h3 {
+    font-family: "Poppins", sans-serif;
+    color: #14213D;
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+
+/* PARAGRAPHS AND LISTS */
+p {
+    margin-bottom: 15px;
+}
+
+ul {
+    padding-left: 25px;
+}
+
+li {
+    margin-bottom: 12px;
+}
+
+/* COLOR SCHEMA SAMPLES */
+.color-sample {
+    width: 100px;
+    height: 45px;
+    border-radius: 6px;
+    margin: 10px 0;
+    border: 1px solid #cccccc;
+}
+
+.navy {
+    background-color: #14213D;
+}
+
+.gold {
+    background-color: #FCA311;
+}
+
+.light-gray {
+    background-color: #F8F9FA;
+}
+
+.dark-gray {
+    background-color: #222222;
+}
+
+/* TYPOGRAPHY EXAMPLES */
+.poppins-example {
+    font-family: "Poppins", sans-serif;
+    font-size: 1.3rem;
+    font-weight: 600;
+    color: #14213D;
+}
+
+.opensans-example {
+    font-family: "Open Sans", sans-serif;
+    font-size: 1.1rem;
+}
+
+/* WIREFRAMES */
+pre {
+    background-color: #F8F9FA;
+    border: 1px solid #14213D;
+    border-radius: 8px;
+    padding: 15px;
+    margin: 15px 0;
+    overflow-x: auto;
+    font-family: monospace;
+    font-size: 0.8rem;
+    line-height: 1.4;
+    color: #14213D;
+}
+
+/* FOOTER */
+footer {
+    background-color: #14213D;
+    color: white;
+    text-align: center;
+    padding: 25px 15px;
+    border-top: 5px solid #FCA311;
+}
+
+footer p:first-child {
+    color: #FCA311;
+    font-family: "Poppins", sans-serif;
+    font-weight: 600;
+    font-size: 1.1rem;
+}
+
+/* MOBILE RESPONSIVENESS */
+@media screen and (max-width: 600px) {
+    header h1 {
+        font-size: 1.6rem;
+    }
+
+    .logo span {
+        font-size: 2.3rem;
+    }
+
+    main {
+        padding: 0 12px;
+        margin: 20px auto;
+    }
+
+    section {
+        padding: 18px;
+    }
+
+    h2 {
+        font-size: 1.2rem;
+    }
+
+    pre {
+        font-size: 0.65rem;
+    }
+}

@@ -1,0 +1,96 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact God'sown Elijah Daniels about software development, software testing, and professional opportunities.">
+    <meta name="author" content="God'sown Elijah Daniels">
+
+    <title>Contact | God'sown Elijah Daniels</title>
+
+    <link rel="stylesheet" href="styles/portfolio.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <header>
+        <a href="index.html" class="logo">
+            <img src="images/logo.webp" alt="God'sown Elijah Daniels logo">
+            <small>Dream • Code • Achieve</small>
+        </a>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="about.html">About Me</a>
+            <a href="projects.html">Projects</a>
+            <a href="contact.html">Contact</a>
+            <a href="references.html">References</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="hero">
+            <h1>Contact Me</h1>
+            <p>
+                I would love to hear from you. Feel free to contact me
+                about job opportunities, software development,
+                software testing, or collaboration.
+            </p>
+        </section>
+
+        <section class="skills">
+            <h2>Send Me a Message</h2>
+
+            <form id="contact-form">
+
+                <label for="name">Full Name</label>
+                <input type="text" id="name" name="name" required>
+
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email" required>
+
+                <label for="subject">Subject</label>
+                <input type="text" id="subject" name="subject" required>
+
+                <label for="message">Your Message</label>
+                <textarea id="message" name="message" rows="6" required></textarea>
+
+                <button type="submit" class="button">Send Message</button>
+
+            </form>
+
+            <p id="form-message"></p>
+        </section>
+
+        <section class="skills">
+            <h2>Professional Interests</h2>
+
+            <p>Software Development</p>
+            <p>Manual Software Testing</p>
+            <p>Quality Assurance (QA)</p>
+            <p>Web Development</p>
+            <p>Professional Collaboration</p>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; <span id="currentyear"></span> God'sown Elijah Daniels</p>
+        <p>Dream • Code • Achieve</p>
+    </footer>
+
+    <script src="scripts/contact.js" defer></script>
+
+<script>
+    document.querySelector("#currentyear").textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>
+
