@@ -2,6 +2,26 @@
 const contactForm = document.querySelector("#contact-form");
 const formMessage = document.querySelector("#form-message");
 
+// Function 1: Get saved messages from Local Storage
+function getSavedMessages() {
+    return JSON.parse(localStorage.getItem("contactMessages")) || [];
+}
+
+// Function 2: Save a new message
+function saveMessage(contactDetails) {
+    const savedMessages = getSavedMessages();
+
+    savedMessages.push(contactDetails);
+
+    localStorage.setItem("contactMessages", JSON.stringify(savedMessages));
+}
+
+// Function 3: Display a confirmation message
+function displayMessage(name) {
+    formMessage.textContent = `Thank you, ${name}! Your message has been saved in this browser.`;
+}
+
+// Listen for contact form submission
 contactForm.addEventListener("submit", function (event) {
     event.preventDefault();
 
@@ -23,13 +43,8 @@ contactForm.addEventListener("submit", function (event) {
         date: new Date().toLocaleString()
     };
 
-    let savedMessages = JSON.parse(localStorage.getItem("contactMessages")) || [];
-
-    savedMessages.push(contactDetails);
-
-    localStorage.setItem("contactMessages", JSON.stringify(savedMessages));
-
-    formMessage.textContent = `Thank you, ${name}! Your message has been saved in this browser.`;
+    saveMessage(contactDetails);
+    displayMessage(name);
 
     contactForm.reset();
 });
