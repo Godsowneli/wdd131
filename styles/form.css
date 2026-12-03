@@ -1,0 +1,112 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f1f5f9;
+    color: #222;
+    line-height: 1.6;
+}
+
+header {
+    background-color: #14213d;
+    color: white;
+    text-align: center;
+    padding: 1.5rem;
+}
+
+main {
+    max-width: 600px;
+    margin: 2rem auto;
+    padding: 1rem;
+}
+
+form {
+    background-color: white;
+    padding: 1.5rem;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+label {
+    display: block;
+    margin-top: 1rem;
+    font-weight: bold;
+}
+
+input,
+select,
+textarea {
+    width: 100%;
+    padding: 0.8rem;
+    margin-top: 0.4rem;
+    border: 1px solid #777;
+    border-radius: 5px;
+    font-size: 1rem;
+}
+
+fieldset {
+    margin-top: 1.5rem;
+    padding: 1rem;
+    border: 1px solid #aaa;
+    border-radius: 6px;
+}
+
+legend {
+    font-weight: bold;
+    padding: 0 0.5rem;
+}
+
+fieldset label {
+    display: inline-block;
+    margin: 0.5rem;
+}
+
+fieldset input[type="radio"],
+fieldset input[type="checkbox"] {
+    width: auto;
+    margin: 0.5rem;
+}
+
+input[type="submit"] {
+    background-color: #14213d;
+    color: white;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 1.5rem;
+}
+
+input[type="submit"]:hover {
+    background-color: #fca311;
+    color: #14213d;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    outline: 3px solid #fca311;
+    outline-offset: 2px;
+}
+
+footer {
+    background-color: #14213d;
+    color: white;
+    text-align: center;
+    padding: 1.5rem;
+    margin-top: 2rem;
+}
+
+@media screen and (min-width: 700px) {
+    main {
+        max-width: 650px;
+    }
+
+    form {
+        padding: 2rem;
+    }
+}
